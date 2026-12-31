@@ -475,14 +475,7 @@ Government grievance platforms commonly provide mechanisms for citizens to lodge
 
 
 
-## 🌐 Project Links
 
-| Resource     | Link                                                                |
-| ------------ | ------------------------------------------------------------------- |
-| 🚀 Live Demo | https://smart-public-grievance-managment.vercel.app                 |
-| 💻 GitHub    | https://github.com/Nithish23013509/Smart-Public-Grievance-Managment |
-
----
 
 ## ⭐ If You Like This Project
 
