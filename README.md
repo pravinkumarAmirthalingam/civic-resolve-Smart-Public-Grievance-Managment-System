@@ -4,12 +4,7 @@ A **Smart Public Grievance Management System** designed to simplify how citizens
 
 The system is designed to make grievance reporting more accessible while helping authorities organize, prioritize, and resolve complaints efficiently.
 
-## 🌐 Live Demo
 
-🚀 **Live Application:**
-https://smart-public-grievance-managment.vercel.app
-
----
 
 ## 📌 Project Overview
 
